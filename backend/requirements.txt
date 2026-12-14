@@ -51,7 +51,7 @@ python-json-logger==4.2.0
 pytest==9.1.1
 pytest-asyncio==1.4.0
 pytest-cov==7.1.0
-faker==40.36.0
+faker==40.69.0
 
 # Utilities
 python-dotenv==1.2.4
